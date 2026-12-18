@@ -1,0 +1,33 @@
+# C++ build outputs
+engine/build/
+engine/mine_engine
+*.o
+*.d
+*.out
+
+# React / Vite dashboard dependencies & build outputs
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.vite/
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime simulation exports & logs
+data/exports/*.csv
+*.log
+*.tmp
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Environment / local overrides (never commit secrets)
+.env
+.env.*
